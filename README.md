@@ -9,23 +9,23 @@ Official installers, portable archives, and SHA-256 verification checksums for *
 Download the latest release from [gapjumper.com](https://gapjumper.com/#download) or from the [Releases](https://github.com/nick-ian-hill/charisma-releases/releases) page.
 
 ### macOS 12+ Universal (Apple Silicon & Intel)
-- **Package:** `Charisma-1.2.0-macOS-Universal.pkg`
+- **Package:** `Charisma-1.2.1-macOS-Universal.pkg`
 - **Formats:** VST3, Audio Unit (AU), Standalone Application, and optional `CharismaMCP` local bridge (`Charisma` & `CharismaFX`)
 - **Security:** Developer ID signed and Apple-notarized
 - **Verify SHA-256:**
   ```bash
-  shasum -a 256 -c Charisma-1.2.0-macOS-Universal.pkg.sha256
+  shasum -a 256 -c Charisma-1.2.1-macOS-Universal.pkg.sha256
   ```
 
 ### Windows 10 / 11 (64-bit)
-- **Package:** `Charisma-1.2.0-Windows-Portable.zip` (self-contained portable archive, zero external runtime DLLs)
+- **Package:** `Charisma-1.2.1-Windows-Portable.zip` (self-contained portable archive, zero external runtime DLLs)
 - **Formats:** VST3 (`Charisma.vst3` & `CharismaFX.vst3`), Standalone Applications (`Charisma.exe` & `CharismaFX.exe`), and optional `CharismaMCP.exe`
 - **Install:** Right-click the `.zip` -> **Properties** -> check **Unblock** -> **OK** (prevents SmartScreen prompts), extract, and copy both `Charisma.vst3` and `CharismaFX.vst3` folders into `C:\Program Files\Common Files\VST3\`. See `README_WINDOWS_INSTALL.txt` inside the archive or [gapjumper.com/#windows-install](https://gapjumper.com/#windows-install) for full steps.
 - **Verify SHA-256 (PowerShell):**
   ```powershell
-  Get-FileHash .\Charisma-1.2.0-Windows-Portable.zip -Algorithm SHA256
+  Get-FileHash .\Charisma-1.2.1-Windows-Portable.zip -Algorithm SHA256
   ```
-  Compare against `Charisma-1.2.0-Windows-Portable.zip.sha256` or [gapjumper.com/changelog](https://gapjumper.com/changelog).
+  Compare against `Charisma-1.2.1-Windows-Portable.zip.sha256` or [gapjumper.com/changelog](https://gapjumper.com/changelog).
 
 ## Support & Documentation
 - Website & Store: https://gapjumper.com
